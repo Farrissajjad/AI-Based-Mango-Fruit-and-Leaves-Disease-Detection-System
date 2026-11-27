@@ -1,0 +1,16 @@
+path: /content/drive/MyDrive/MangoGuard_YOLO
+train: images/train
+val: images/val
+nc: 11
+names:
+- Alternaria_Mango
+- Anthracnose_Mango
+- Anthracnose_leaf
+- Bacterial_Canker_leaf
+- Black_Mould_Rot_Mango
+- Die_Back_leaf
+- Gall_Midge_leaf
+- Healthy_Mango
+- Healthy_leaf
+- Lasiodiplodia_Mango
+- Powdery_Mildew_leaf
